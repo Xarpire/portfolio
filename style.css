@@ -94,6 +94,10 @@ header nav.menu-pc {
     text-align: center;
     margin-left: 10px; /* adiciona um espaçamento entre o menu e o botão */
   }
+  .logo{
+    margin-left: 20px;
+  }
+
 }
 
 @media (max-width: 768px) {
@@ -105,6 +109,11 @@ header nav.menu-pc {
     /* faz o menu de desktop desaparecer  */
     display: none;
   }
+
+  .txt-topo-site{
+    width: 90%;
+  }
+
 }
 
 header a {
@@ -199,6 +208,10 @@ section.especialidades {
   .botoes-especialidade {
     margin-top: -170px;
   }
+}
+
+.btn-especialidades a{
+  text-decoration: none;
 }
 
 .btn-especialidades button {
@@ -723,64 +736,167 @@ section.projetos {
   height: 100vh;
 }
 
-.projetos .flex {
-  margin: auto;
-  position: relative;
-  width: 80%;
+.container_pjt {
+    max-width: 700px;
+    width: 90%;
+    height: 70vh;
+    background-color: #0a1122;
+    padding: 30px 10px;
+    border-radius: 15px;
+    border: 2px solid #ffffff2d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
 }
 
-.txt-pjt {
-  border: 2px solid #0099ff;
-  width: 80%;
-  margin: auto;
-  position: relative;
-  top: 50%;
-  text-replace: translateY(-50%);
-  margin-bottom: 15px;
+.container_pjt nav{
+    position: relative;
+    height: 50px;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.projetos h1 {
-  text-align: center;
-  color: #fff;
-  padding: 30px;
+.container_pjt nav::after{
+    content: "";
+    background: silver;
+    width: 100%;
+    height: 1px;
+    position: absolute;
+    top: 47px;
+    filter: blur(0.5px);
 }
 
-.projetos h2 {
-  text-align: center;
+.container_pjt nav label{
+    position: relative;
+    display: block;
+    height: 100%;
+    width: 100%;
+    text-align: center;
+    line-height: 50px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    color: #a1a1a1;
+}
+
+#Promo:checked ~ nav label .Promo,
+#Promo:checked ~ nav label .Snake,
+#Promo:checked ~ nav label .velha {
+color: #a1a1a1;
+}
+
+input[type='radio']{
+    display: none;
+}
+
+.container_pjt nav .slider{
+    position: absolute;
+    height: 4.5px;
+    background-color: #0099ff;
+    border-radius: 20px;
+    width: 20%;
+    z-index: 1;
+    left: 0;
+    bottom: 0;
+    top: 45px;
+    transition: all 0.3s ease;
+    filter: blur(0.4px);
+}
+
+#Snake:checked ~ nav .slider{
+    left: 40%;
+}
+
+#velha:checked ~ nav .slider{
+    left: 73%;
+}
+
+#Promo:checked ~ nav .slider{
+    left: 6%;
+}
+
+#Snake:checked ~ nav .Snake{
+    color: #fff;
+}
+
+#velha:checked ~ nav .velha{
+    color: #fff;
+}
+
+#Promo:checked ~ nav .Promo{
+    color: #fff;
+}
+
+section .content{
+    display: none;
+    margin-bottom: 20px;
+}
+
+section .content_pjt{
+  height: 45%;
+  width: 100%;
+}
+
+section .content .title_pjt{
+    font-size: 21px;
+    font-weight: 600;
+    margin: 30px 0 10px 0;
+}
+
+#Promo:checked ~ section .content-1{
+    display: block;
+}
+
+#Snake:checked ~ section .content-2{
+    display: block;
+}
+
+#velha:checked ~ section .content-3{
+    display: block;
+}
+
+.txt-pjt{
   color: #a1a1a1;
-  padding: 30px;
 }
 
-.projetos p {
-  display: flex;
-  color: white;
-  text-align: center;
-  justify-content: center;
+.title_pjt{
+  color: #0099ff;
+  margin-left: 20px;
 }
 
-.cards {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
+.content-1, .content-2, .content-3{
+  color: #a1a1a1;
+  padding: 20px;
 }
 
-.card1, .card2, .card3 {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: 25%;
-  height: 400px;
-  border: 1px solid #205ad7;
-  border-radius: 10px;
-  padding: 10px;  
+@media (max-width: 650px) {
+  .container_pjt nav::after{
+    margin-top: 30px;
   }
 
-.imagem-web {
-  width: 230px;
+.container_pjt nav .slider{
+  transform: translateY(30px);
 }
 
-.imagem-web:hover{
-  transform: scale(1.5) translateY(-35px) ;
+.container_pjt nav label{
+    height: 100px ;
+}
+
+.txt-pjt{
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.container_pjt nav label{
+  height: 50px;
+  line-height: 20px;
+}
+
 }
 
 /* --------------------- ESTILO ENTRE EM CONTATO --------------------- */

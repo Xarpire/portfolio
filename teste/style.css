@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(43deg, #4158D0 0%,#c850c0 46%,#ffcc70 100%);
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+    background-color: #fff;
+    padding: 30px 10px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+}
+
+.container nav{
+    position: relative;
+    height: 50px;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container nav::after{
+    content: "";
+    background: silver;
+    width: 100%;
+    height: 1px;
+    position: absolute;
+    top: 47px;
+    filter: blur(0.5px);
+}
+
+.container nav label{
+    position: relative;
+    display: block;
+    height: 100%;
+    width: 100%;
+    text-align: center;
+    line-height: 50px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#Promo:checked ~ nav label .Promo,
+#Promo:checked ~ nav label .Snake,
+#Promo:checked ~ nav label .velha {
+color: #6f55ca;
+}
+
+input[type='radio']{
+    display: none;
+}
+
+.container nav .slider{
+    position: absolute;
+    height: 4.5px;
+    background-color: #6f55ca;
+    border-radius: 20px;
+    width: 20%;
+    z-index: 1;
+    left: 0;
+    bottom: 0;
+    transition: all 0.3s ease;
+    filter: blur(0.4px);
+}
+
+#Snake:checked ~ nav .slider{
+    left: 40%;
+}
+
+#velha:checked ~ nav .slider{
+    left: 73%;
+}
+
+#Promo:checked ~ nav .slider{
+    left: 6%;
+}
+
+#Snake:checked ~ nav .Snake{
+    color: #6f55ca;
+}
+
+#velha:checked ~ nav .velha{
+    color: #6f55ca;
+}
+
+#Promo:checked ~ nav .Promo{
+    color: #6f55ca;
+}
+
+section{
+    filter: blur(0.3px);
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+section .content{
+    display: none;
+    margin-bottom: 20px;
+}
+
+section .content .title{
+    font-size: 21px;
+    font-weight: 600;
+    margin: 30px 0 10px 0;
+}
+
+#Promo:checked ~ section .content-1{
+    display: block;
+}
+
+#Snake:checked ~ section .content-2{
+    display: block;
+}
+
+#velha:checked ~ section .content-3{
+    display: block;
+}
