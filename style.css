@@ -493,29 +493,43 @@ h2 {
 }
 
 .habilidade-tecnica .imagenssvg {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
-  width: 100%;
+  gap: 10px;
+  row-gap: 10px;
+  padding: 10px;
 }
 
 .habilidade-tecnica .imagenssvg p {
   color: #fff;
-  margin-top: 5px;
   padding-right: 15px;
   font-size: 14px;
+  width: 100%;
+  margin: 0;
 }
 
 .svg-texto {
   background-color: #182532;
-  display: inline-flex;
+  display: flex;
+  justify-content: center;
+  align-content: center;
   align-items: center;
-  border-radius: 10px;
-  margin: 10px 10px;
+  border-radius: 0px;
 }
 
+.svg-textotec {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+}
+
+
 .habilidade-tecnica img {
-  height: 40px;
-  padding: 5px;
-  margin: 0 10px;
+  display: block;
+  margin: 0 auto;
 }
 
 .habilidade-interpessoal {
@@ -537,16 +551,22 @@ h2 {
 }
 
 .habilidade-interpessoal .imagenssvg2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px; 
   align-items: center;
   width: 100%;
+  padding: 10px;
 }
 
 .habilidade-interpessoal img {
+  display: block;
   height: 40px;
   background-color: #182532;
   border-radius: 5px;
   padding: 5px;
-  margin: 0 10px;
+  margin: 0 auto;
 }
 
 .habilidade-interpessoal p {
